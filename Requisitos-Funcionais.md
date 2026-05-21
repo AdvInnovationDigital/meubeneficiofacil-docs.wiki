@@ -23,7 +23,7 @@
 | RF012 | Preço claro antes do checkout — zero cobrança oculta |
 | RF013 | Coleta dos dados pessoais necessários ao documento |
 | RF014 | PIX, cartão de crédito e boleto — sem cadastro/login do usuário |
-| RF015 | Integração Mercado Pago ou Asaas com webhook de confirmação |
+| RF015 | Integração **InfinitePay** com webhook de confirmação (substitui Mercado Pago — ADR 2026-05-08) |
 | RF016 | Acionar IA para preencher template com os dados coletados após confirmação de pagamento |
 | RF017 | Gerar PDF com identidade visual, cabeçalho institucional e marca d'água de autenticação |
 | RF018 | Download imediato do PDF |
@@ -87,6 +87,22 @@
 | RF051 | Não há área logada, perfil ou histórico para o cidadão |
 | RF052 | Identificação via WhatsApp + protocolo |
 | RF053 | Número de WhatsApp em **hash com salt**, mantendo apenas 4 últimos dígitos em claro |
+
+## 4.7.1 Entrega WhatsApp + Chat (EPIC-6)
+
+Detalhes de implementação do RF019, RF028, RF030, RF035, RF038, RF039 e RF049 estão consolidados em [Stack e Arquitetura → Entrega WhatsApp + Chat de dúvidas](Stack-e-Arquitetura#entrega-whatsapp--chat-de-dúvidas-epic-6).
+
+Resumo:
+
+- **Pipeline entrega:** webhook → fila Upstash Redis → worker Node em VM Oracle Cloud Always Free → EvolutionAPI. Webhook responde <200ms; retry exponencial até 5 tentativas.
+- **OTP WhatsApp (RF030):** mesma fila, fila separada `wa:otp`. Payload OTP TTL 10min no Redis.
+- **Alerta 7d expiração (RF035):** `pg_cron` diário 09h BRT → Edge Function `alerta-expiracao-pdf` → fila WA.
+- **Chat dúvidas (RF038):** `POST /api/chat` síncrono, rate limit 20 turnos/h por sessão. LLM real (Llama 3.3 70B free + Gemma fallback).
+- **Guardrails (RF039, RF042):** regex pre-check + LLM post-check classifier. Hit → resposta canned com disclaimer canônico. Persistência em `conversas_chat`, anonimização 7d.
+- **Reenvio manual (RF049):** `/admin/entregas` (escopo reduzido) — lista falhas + botão reenviar. Auth Supabase + role admin.
+- **Cifragem número WhatsApp:** AES-256-GCM em `protocolos.whatsapp_cifrado` para permitir envio (hash sozinho não basta para enviar).
+
+ADR: [`2026-05-20-epic6-arquitetura-entrega-whatsapp`](https://github.com/Lleooli/direitofacil-app) (no vault Obsidian privado).
 
 ## 4.8 Compliance e LGPD
 
