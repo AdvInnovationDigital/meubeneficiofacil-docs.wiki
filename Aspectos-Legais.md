@@ -2,7 +2,7 @@
 
 ## Estatuto da OAB (Lei nº 8.906/94)
 
-DireitoFácil **não presta serviço advocatício**. Os documentos gerados são requerimentos administrativos, baseados em formulários oficiais ou modelos genéricos sem fundamentação jurídica personalizada.
+Meu Benefício Fácil **não presta serviço advocatício**. Os documentos gerados são requerimentos administrativos, baseados em formulários oficiais ou modelos genéricos sem fundamentação jurídica personalizada.
 
 ### Disclaimer obrigatório
 
@@ -15,7 +15,7 @@ Deve constar de forma visível:
 
 **Texto sugerido:**
 
-> *DireitoFácil não é escritório de advocacia e não presta serviços jurídicos. Este documento é um requerimento administrativo padronizado, gerado a partir de informações fornecidas por você. Para análise jurídica personalizada ou em caso de indeferimento, recomendamos consultar um advogado de sua confiança.*
+> *Meu Benefício Fácil não é escritório de advocacia e não presta serviços jurídicos. Este documento é um requerimento administrativo padronizado, gerado a partir de informações fornecidas por você. Para análise jurídica personalizada ou em caso de indeferimento, recomendamos consultar um advogado de sua confiança.*
 
 ## Termo de Uso e Política de Privacidade
 

@@ -23,17 +23,17 @@ A referência principal é o modelo de **automação de documentos administrativ
 - [recorre.ai](https://recorre.ai) — uso da IA como diferencial percebido
 - [detran.multafacil.com.br](https://detran.multafacil.com.br) — geração de documento administrativo
 
-DireitoFácil aplica esse mesmo modelo ao universo de benefícios federais, começando pela Previdência Social.
+Meu Benefício Fácil aplica esse mesmo modelo ao universo de benefícios federais, começando pela Previdência Social.
 
 ## Sugestões de Nome
 
 | Opção | Nome | Justificativa |
 |-------|------|---------------|
-| 1 | **DireitoFácil** | Direto, evoca simplicidade e o benefício central; alto potencial de memorização e SEO. |
+| 1 | **Meu Benefício Fácil** | Direto, evoca simplicidade e o benefício central; alto potencial de memorização e SEO. |
 | 2 | **MeuBenefício.app** | Posicionamento pessoal e digital nativo, alinhado com o Meu INSS. |
 | 3 | **JáÉSeu** | Tom afirmativo e popular, comunica que o direito já pertence ao cidadão. |
 
-Nome provisório adotado: **DireitoFácil**.
+Nome provisório adotado: **Meu Benefício Fácil**.
 
 ## O que a plataforma **não** é
 

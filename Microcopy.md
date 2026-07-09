@@ -82,7 +82,7 @@
 
 ## Mensagens de IA (Chat)
 
-- Abrir com **identificação clara:** "Oi! Eu sou a assistente virtual do DireitoFácil. Posso te ajudar com dúvidas, mas não substituo um advogado."
+- Abrir com **identificação clara:** "Oi! Eu sou a assistente virtual do Meu Benefício Fácil. Posso te ajudar com dúvidas, mas não substituo um advogado."
 - **Nunca** dar conselho jurídico personalizado — sempre informação geral.
 - Diante de caso complexo: "Esse caso é mais delicado — o ideal é conversar com um advogado de confiança. Quer que eu te explique o geral mesmo assim?"
 
