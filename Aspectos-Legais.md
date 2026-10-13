@@ -10,7 +10,7 @@ Deve constar de forma visível:
 
 - No **rodapé de toda página** do site.
 - Na **tela de checkout antes do pagamento**.
-- No **rodapé de cada PDF gerado**.
+- Na **mensagem de entrega do documento** (WhatsApp). O PDF **não** leva disclaimer, logo ou marca: marca de terceiro pode motivar recusa no INSS (decisão de 2026-10-13).
 - Na **resposta padrão do chat de IA** quando solicitada análise jurídica complexa.
 
 **Texto sugerido:**

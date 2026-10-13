@@ -25,7 +25,7 @@
 | RF014 | PIX, cartão de crédito e boleto — sem cadastro/login do usuário |
 | RF015 | Integração **InfinitePay** com webhook de confirmação (substitui Mercado Pago — ADR 2026-05-08) |
 | RF016 | Acionar IA para preencher template com os dados coletados após confirmação de pagamento |
-| RF017 | Gerar PDF com identidade visual, cabeçalho institucional e marca d'água de autenticação |
+| RF017 | Gerar PDF limpo, sem logo, marca, rodapé ou assinatura da plataforma (marca de terceiro pode motivar recusa no INSS) |
 | RF018 | Download imediato do PDF |
 | RF019 | Envio do PDF por WhatsApp via EvolutionAPI |
 | RF020 | Reedição gratuita de dados em até 24h após a geração (erro de digitação) |
@@ -111,4 +111,4 @@ ADR: [`2026-05-20-epic6-arquitetura-entrega-whatsapp`](https://github.com/Lleool
 | RF054 | Consentimento explícito antes do formulário, com opt-in granular |
 | RF055 | Canal público de exclusão de dados, atendido em até 15 dias |
 | RF056 | Disclaimer em todas as páginas — não presta serviço advocatício |
-| RF057 | Disclaimer no rodapé de cada PDF gerado |
+| RF057 | Disclaimer exibido antes do download (resultado, checkout, WhatsApp) e não dentro do PDF |
